@@ -2,12 +2,17 @@
 
 # dependencies
 node_modules/
+frontend/node_modules/
 
 # Expo
 .expo/
+frontend/.expo/
 dist/
+frontend/dist/
 web-build/
+frontend/web-build/
 expo-env.d.ts
+frontend/expo-env.d.ts
 
 # Native
 .kotlin/
@@ -32,6 +37,8 @@ yarn-error.*
 
 # local env files
 .env*.local
+backend/.env
+frontend/.env
 
 # typescript
 *.tsbuildinfo
@@ -39,3 +46,5 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+frontend/ios
+frontend/android

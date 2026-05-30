@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "garage-mobile-app",
+    "name": "Garage Mobile",
     "slug": "garage-mobile-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -26,12 +26,20 @@
     },
     "plugins": [
       "expo-router",
+      "expo-font",
+      [
+        "@stripe/stripe-react-native",
+        {
+          "merchantIdentifier": "merchant.com.garagemobile.app",
+          "enableGooglePay": true
+        }
+      ],
       [
         "expo-splash-screen",
         {
           "image": "./assets/images/splash-icon.png",
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff"
+          "backgroundColor": "#09131D"
         }
       ]
     ],
